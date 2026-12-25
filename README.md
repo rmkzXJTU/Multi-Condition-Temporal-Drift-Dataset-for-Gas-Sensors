@@ -2,7 +2,7 @@
 
 ## Overview
 
-This dataset accompanies the article **[Prediction of Mixed Gas Concentration via Dual-Adversarial Drift-Adaptive Regression Network](https://doi.org/10.1016/j.snb.2026.141459)**, published online in *Sensors and Actuators B: Chemical* (2026). The paper and its supplementary material describe the experimental setup, gas mixing, and data acquisition in detail.
+This dataset accompanies the article **[Prediction of Mixed Gas Concentration via Dual-Adversarial Drift-Adaptive Regression Network](https://doi.org/10.1016/j.snb.2026.141459)**, published in *Sensors and Actuators B: Chemical*. The paper and its supplementary material describe the experimental setup, gas mixing, and data acquisition in detail.
 
 The dataset contains 12 subsets covering two test months (July and November), two set temperatures (25°C and 50°C), and three moist-air proportions (0%, 10%, and 50%). Each subset contains approximately 32,500 samples of multichannel time-series responses continuously collected by a 24-sensor array, with the concentrations of H2 and dimethyl carbonate (DMC) provided as labels.
 
@@ -123,6 +123,6 @@ Each label CSV contains two target columns:
 
 If you use this dataset in your research, please cite the accompanying article.
 
-> Renhong Yao, Jifeng Chu, Yibi Cheng, Jiajun Liu, Aijun Yang, Chenhui Li, Huan Yuan, Mingzhe Rong and Xiaohua Wang (2026). Prediction of Mixed Gas Concentration via Dual-Adversarial Drift-Adaptive Regression Network. *Sensors and Actuators B: Chemical*, Article 141459. [https://doi.org/10.1016/j.snb.2026.141459](https://doi.org/10.1016/j.snb.2026.141459)
+> R. Yao, J. Chu, Y. Cheng, J. Liu, A. Yang, C. Li, H. Yuan, M. Rong, X. Wang, Prediction of mixed gas concentration via dual-adversarial drift-adaptive regression network, *Sensors and Actuators B: Chemical* 475 (2027) 141459, [https://doi.org/10.1016/j.snb.2026.141459](https://doi.org/10.1016/j.snb.2026.141459).
 
 This dataset is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). See [LICENSE](LICENSE) for the full terms.
